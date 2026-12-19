@@ -1,8 +1,8 @@
 <template>
   <div ref="CarouselTextEffect01" class="absolute-center full-width custom-caption text-wrapper">
 
-        <h2 class="con_01 non-selectable">Reliable Sealing</h2>
-        <h2 class="con_02 non-selectable">Solution Partner</h2>
+        <h2 class="con_01 non-selectable text-uppercase">Reliable Sealing</h2>
+        <h2 class="con_02 non-selectable text-uppercase">Solution Partner</h2>
 
   </div>
 </template>
@@ -85,7 +85,6 @@ onUnmounted(() => {
 }
 
 .con_02{
-  color: white;
   text-shadow: 4px 2px 4px #000000;
 }
 

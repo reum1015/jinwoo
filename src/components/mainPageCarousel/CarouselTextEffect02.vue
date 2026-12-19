@@ -1,8 +1,8 @@
 <template>
   <div ref="main" class="absolute-center full-width custom-caption text-wrapper">
 
-  <h2 class="con_01 non-selectable"> Fast Response</h2>
-  <h2 class="con_02 non-selectable"> Accurate Solution</h2>
+  <h2 class="con_01 non-selectabl text-uppercase"> Fast Response</h2>
+  <h2 class="con_02 non-selectable text-uppercase"> Accurate Solution</h2>
 
 
   </div>
@@ -68,12 +68,13 @@ onUnmounted(() => {
   font-weight: 600;
   letter-spacing: -0.04em;
 }
-
-
-.char{
-
+.con_01{
+  text-shadow: 3px 4px 5px #000000;
 }
 
+.con_02{
+  text-shadow: 4px 2px 4px #000000;
+}
 
 
 

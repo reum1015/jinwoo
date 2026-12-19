@@ -1,15 +1,11 @@
 <template>
   <div ref="main" class="absolute-center full-width custom-caption text-wrapper">
-
-    <h2 class="con_01 text_01 non-selectable"> Quality First</h2>
-    <h2 class="con_01 text_02 non-selectable"> Performance Proven</h2>
-
+    <h2 class="con_01 text_01 non-selectable text-uppercase"> Quality First</h2>
+    <h2 class="con_02 text_02 non-selectable text-uppercase"> Performance Proven</h2>
   </div>
 </template>
 
 <script setup>
-
-
 import {onMounted, onUnmounted, ref} from "vue";
 import gsap from "gsap";
 import {SplitText} from "gsap/SplitText";
@@ -59,8 +55,10 @@ onUnmounted(() => {
   font-weight: 600;
   letter-spacing: -0.04em;
 }
-.char{
-
+.text_01{
+  text-shadow: 3px 4px 5px #000000;
 }
-
+.text_02{
+  text-shadow: 4px 2px 4px #000000;
+}
 </style>
